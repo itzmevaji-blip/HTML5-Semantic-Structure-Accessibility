@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantic Accessible Page</title>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Welcome to Our Site</h1>
+      <p>A short introduction goes here.</p>
+    </section>
+
+    <section aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <article>
+        <h3>Service One</h3>
+        <p>Description of service one.</p>
+      </article>
+      <article>
+        <h3>Service Two</h3>
+        <p>Description of service two.</p>
+      </article>
+    </section>
+
+    <aside aria-label="Related links">
+      <h2>You might also like</h2>
+      <ul>
+        <li><a href="#">Related link 1</a></li>
+        <li><a href="#">Related link 2</a></li>
+      </ul>
+    </aside>
+
+    <form aria-label="Contact form">
+      <fieldset>
+        <legend>Contact Us</legend>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required aria-describedby="email-hint">
+        <span id="email-hint">We'll never share your email.</span>
+
+        <button type="submit">Send</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Company. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
